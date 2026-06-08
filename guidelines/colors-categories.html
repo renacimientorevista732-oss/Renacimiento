@@ -1,0 +1,23 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Category accents" subtitle="Section color coding across the magazine" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px; background: var(--paper-1); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .cat { border-top: 3px solid var(--c); padding-top: 10px; }
+  .cat .label { font-family: var(--font-title); font-size: 12px; letter-spacing: var(--ls-kicker); text-transform: uppercase; color: var(--c); font-weight: 700; }
+  .cat .hex { font-family: var(--font-mono); font-size: 11px; color: var(--ink-400); display:block; margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div class="cat" style="--c:var(--cat-personas)"><span class="label">Personas</span><span class="hex">indigo · #383880</span></div>
+    <div class="cat" style="--c:var(--cat-iniciativas)"><span class="label">Iniciativas</span><span class="hex">orange · #F09028</span></div>
+    <div class="cat" style="--c:var(--cat-opinion)"><span class="label">Opinión</span><span class="hex">coral · #E84F38</span></div>
+    <div class="cat" style="--c:var(--cat-ediciones)"><span class="label">Ediciones</span><span class="hex">yellow · #E8B12E</span></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+/* ============================================================
+   Renacimiento — Base element defaults
+   Applied to cards, components and UI kits so brand type &
+   color are correct without extra wiring.
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  letter-spacing: var(--ls-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-title);
+  font-weight: var(--fw-regular);
+  color: var(--text-primary);
+  margin: 0 0 0.4em;
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-h1); line-height: var(--lh-snug); letter-spacing: var(--ls-display); }
+h2 { font-size: var(--fs-h2); line-height: var(--lh-snug); }
+h3 { font-size: var(--fs-h3); line-height: var(--lh-title); }
+h4 { font-size: var(--fs-h4); line-height: var(--lh-title); }
+
+p { margin: 0 0 1em; text-wrap: pretty; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); }
+
+/* Editorial helpers ---------------------------------------- */
+.kicker {
+  font-family: var(--font-title);
+  font-size: var(--fs-kicker);
+  letter-spacing: var(--ls-kicker);
+  text-transform: uppercase;
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+.display {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-display);
+  line-height: var(--lh-tight);
+}
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: var(--ink-700);
+  font-weight: var(--fw-light);
+}
+
+::selection { background: var(--yellow-200); color: var(--ink-900); }
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}

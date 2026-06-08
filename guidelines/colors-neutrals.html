@@ -1,0 +1,36 @@
+<!-- @dsCard group="Colors" viewport="700x210" name="Paper & Ink — editorial neutrals" subtitle="Warm paper backgrounds and near-black ink text" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px; background: var(--paper-1); }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .sw { height: 84px; border-radius: var(--radius-md); display: flex; flex-direction: column; justify-content: flex-end; padding: 10px; border: 1px solid rgba(28,27,34,0.08); }
+  .sw .name { font-family: var(--font-title); font-size: 12px; letter-spacing: var(--ls-label); }
+  .sw .hex { font-family: var(--font-mono); font-size: 11px; opacity: 0.8; }
+  .light { color: var(--ink-900); }
+  .dark { color: var(--paper-1); }
+  .cap { font-family: var(--font-title); font-size: 12px; letter-spacing: var(--ls-kicker); text-transform: uppercase; color: var(--ink-400); margin: 0 0 12px; }
+</style>
+</head>
+<body>
+  <p class="cap">Paper</p>
+  <div class="grid" style="margin-bottom:12px">
+    <div class="sw light" style="background:var(--paper-0)"><span class="name">paper-0</span><span class="hex">#FFFFFF</span></div>
+    <div class="sw light" style="background:var(--paper-1)"><span class="name">paper-1 · bg</span><span class="hex">#FAF7F2</span></div>
+    <div class="sw light" style="background:var(--paper-2)"><span class="name">paper-2</span><span class="hex">#F3EEE5</span></div>
+    <div class="sw light" style="background:var(--paper-3)"><span class="name">paper-3</span><span class="hex">#EAE3D6</span></div>
+    <div class="sw light" style="background:var(--line)"><span class="name">line</span><span class="hex">#E3DACB</span></div>
+  </div>
+  <p class="cap">Ink</p>
+  <div class="grid">
+    <div class="sw dark" style="background:var(--ink-900)"><span class="name">ink-900 · text</span><span class="hex">#1C1B22</span></div>
+    <div class="sw dark" style="background:var(--ink-700)"><span class="name">ink-700</span><span class="hex">#3B3A44</span></div>
+    <div class="sw dark" style="background:var(--ink-500)"><span class="name">ink-500</span><span class="hex">#6E6C77</span></div>
+    <div class="sw light" style="background:var(--ink-400)"><span class="name">ink-400</span><span class="hex">#94919C</span></div>
+    <div class="sw light" style="background:var(--ink-300)"><span class="name">ink-300</span><span class="hex">#BCB8C2</span></div>
+  </div>
+</body>
+</html>

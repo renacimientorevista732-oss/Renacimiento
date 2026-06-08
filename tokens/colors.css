@@ -1,0 +1,84 @@
+/* ============================================================
+   Renacimiento — Color tokens
+   Sampled directly from the brand logotipo / isotipo.
+   The magazine reads on warm "paper"; brand color is used as
+   editorial accent, never as large flat fills.
+   ============================================================ */
+:root {
+  /* ---- Brand: Coral (Rojo Renacimiento) — primary -------- */
+  --coral-700: #C23C28;   /* hover / links on paper            */
+  --coral-600: #E84F38;   /* PRIMARY — wordmark red            */
+  --coral-500: #ED6A54;   /* lighter accent                    */
+  --coral-300: #F4A99A;
+  --coral-100: #FBE4DE;   /* tint surface                      */
+
+  /* ---- Brand: Indigo (Azul Vitalista) — secondary -------- */
+  --indigo-900: #21214E;
+  --indigo-800: #2C2C66;
+  --indigo-700: #383880;   /* SECONDARY — the "vitalista" band  */
+  --indigo-500: #5A5AA0;
+  --indigo-300: #A6A6CC;
+  --indigo-100: #E4E4F0;   /* tint surface                      */
+
+  /* ---- Brand: Orange (Naranja Amanecer) — support -------- */
+  --orange-600: #D97A1E;
+  --orange-500: #F09028;   /* isotipo ring                      */
+  --orange-300: #F6BE7E;
+  --orange-100: #FCE8D0;
+
+  /* ---- Brand: Yellow (Amarillo Polluelo) — support ------- */
+  --yellow-500: #E8B12E;
+  --yellow-400: #F8C048;   /* the chick                         */
+  --yellow-200: #FBDE96;
+  --yellow-100: #FDF1D2;
+
+  /* ---- Paper & Ink (warm editorial neutrals) ------------- */
+  --paper-0:  #FFFFFF;     /* pure white — flipbook pages       */
+  --paper-1:  #FAF7F2;     /* page background — warm off-white  */
+  --paper-2:  #F3EEE5;     /* alternate surface / cards         */
+  --paper-3:  #EAE3D6;     /* hover surface                     */
+  --line:     #E3DACB;     /* hairline dividers (warm)          */
+  --line-strong: #CFC4B1;
+
+  --ink-900:  #1C1B22;     /* primary text — near-black, cool   */
+  --ink-700:  #3B3A44;     /* strong secondary                  */
+  --ink-500:  #6E6C77;     /* secondary text                    */
+  --ink-400:  #94919C;     /* muted / captions                  */
+  --ink-300:  #BCB8C2;     /* disabled                          */
+
+  /* ---- Semantic / status -------------------------------- */
+  --success: #3F8F5B;
+  --warning: #D9911E;
+  --danger:  #C23C28;
+  --info:    #383880;
+
+  /* ============ Semantic aliases ============ */
+  --color-bg:           var(--paper-1);
+  --color-surface:      var(--paper-0);
+  --color-surface-alt:  var(--paper-2);
+  --color-surface-hover:var(--paper-3);
+  --color-border:       var(--line);
+  --color-border-strong:var(--line-strong);
+
+  --text-primary:   var(--ink-900);
+  --text-secondary: var(--ink-500);
+  --text-muted:     var(--ink-400);
+  --text-inverse:   var(--paper-1);
+
+  --color-primary:        var(--coral-600);
+  --color-primary-hover:  var(--coral-700);
+  --color-primary-ink:    #FFFFFF;
+  --color-accent:         var(--indigo-700);
+  --color-accent-hover:   var(--indigo-800);
+  --color-accent-ink:     #FFFFFF;
+
+  --link:        var(--coral-700);
+  --link-hover:  var(--coral-600);
+  --focus-ring:  var(--indigo-500);
+
+  /* Editorial category accents (sections of the magazine) */
+  --cat-personas:    var(--indigo-700);  /* Personas que inspiran */
+  --cat-iniciativas: var(--orange-500);  /* Iniciativas           */
+  --cat-opinion:     var(--coral-600);   /* Opinión y reflexión   */
+  --cat-ediciones:   var(--yellow-500);  /* Ediciones             */
+}

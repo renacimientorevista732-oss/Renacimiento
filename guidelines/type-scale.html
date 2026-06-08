@@ -1,0 +1,36 @@
+<!-- @dsCard group="Type" viewport="700x230" name="Type scale & kicker" subtitle="Hierarchy ladder + the editorial kicker rule" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 24px; background: var(--paper-1); display: flex; gap: 34px; }
+  .col { flex: 1; }
+  .ladder > div { font-family: var(--font-title); color: var(--ink-900); line-height: 1.05; margin-bottom: 6px; display:flex; align-items: baseline; gap: 10px; }
+  .ladder .tk { font-family: var(--font-mono); font-size: 11px; color: var(--ink-400); }
+  .kicker-block { border-top: 1.5px solid var(--ink-900); padding-top: 10px; }
+  .k { font-family: var(--font-title); font-size: 13px; letter-spacing: var(--ls-kicker); text-transform: uppercase; font-weight: 700; color: var(--coral-600); }
+  .ktitle { font-family: var(--font-title); font-size: 26px; line-height: 1.1; margin-top: 6px; color: var(--ink-900); }
+  .cap { font-family: var(--font-title); font-size: 12px; letter-spacing: var(--ls-kicker); text-transform: uppercase; color: var(--ink-400); margin: 0 0 12px; }
+</style>
+</head>
+<body>
+  <div class="col">
+    <p class="cap">Scale</p>
+    <div class="ladder">
+      <div style="font-size:40px">H1 <span class="tk">--fs-h1</span></div>
+      <div style="font-size:30px">H2 <span class="tk">--fs-h2</span></div>
+      <div style="font-size:23px">H3 <span class="tk">--fs-h3</span></div>
+      <div style="font-size:18px;font-family:var(--font-body)">Body <span class="tk">--fs-body</span></div>
+    </div>
+  </div>
+  <div class="col">
+    <p class="cap">Kicker + rule</p>
+    <div class="kicker-block">
+      <span class="k">Personas que inspiran</span>
+      <div class="ktitle">La maestra que reinventó su escuela rural</div>
+    </div>
+  </div>
+</body>
+</html>

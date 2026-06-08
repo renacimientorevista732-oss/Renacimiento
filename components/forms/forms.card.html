@@ -1,0 +1,50 @@
+<!-- @dsCard group="Components" viewport="700x340" name="Forms — Input · NewsletterField" subtitle="Search, contact and boletín fields" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { margin: 0; padding: 28px; background: var(--paper-1); }
+  .group { margin-bottom: 26px; }
+  .glabel { font-family: var(--font-title); font-size: 11px; letter-spacing: var(--ls-kicker); text-transform: uppercase; color: var(--ink-400); margin: 0 0 14px; }
+  .row { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-end; }
+  .inv { background: var(--indigo-700); border-radius: var(--radius-md); padding: 22px; }
+  .inv .glabel { color: var(--indigo-300); }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script>if(!window.RenacimientoDesignSystem_74cf3b){document.write('<script src="../../assets/ds-bundle.js"><\/script>');}</script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    const { Input, NewsletterField } = window.RenacimientoDesignSystem_74cf3b;
+    function Demo() {
+      const [a,setA]=React.useState(''); const [b,setB]=React.useState('');
+      return (
+        <div>
+          <div className="group">
+            <p className="glabel">Input</p>
+            <div className="row">
+              <Input label="Correo" placeholder="tu@correo.com" value={a} onChange={e=>setA(e.target.value)} style={{width:240}} />
+              <Input variant="underline" placeholder="Buscar artículos…" value={b} onChange={e=>setB(e.target.value)} style={{width:240}} />
+            </div>
+          </div>
+          <div className="group">
+            <p className="glabel">NewsletterField · paper</p>
+            <NewsletterField />
+          </div>
+          <div className="inv">
+            <p className="glabel">NewsletterField · inverse</p>
+            <NewsletterField tone="inverse" buttonLabel="Recibir ediciones" />
+          </div>
+        </div>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- @dsCard group="Colors" viewport="700x190" name="Indigo — Azul Vitalista (secondary)" subtitle="Secondary: dark sections, Personas, info" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px; background: var(--paper-1); }
+  .row { display: flex; gap: 0; border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); }
+  .sw { flex: 1; height: 120px; display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; }
+  .sw .name { font-family: var(--font-title); font-size: 13px; letter-spacing: var(--ls-label); }
+  .sw .hex { font-family: var(--font-mono); font-size: 12px; opacity: 0.85; }
+  .light { color: var(--ink-900); }
+  .dark { color: #fff; }
+  .cap { font-family: var(--font-title); font-size: 12px; letter-spacing: var(--ls-kicker); text-transform: uppercase; color: var(--ink-400); margin: 0 0 12px; }
+</style>
+</head>
+<body>
+  <p class="cap">Indigo · secondary</p>
+  <div class="row">
+    <div class="sw dark" style="background:var(--indigo-900)"><span class="name">900</span><span class="hex">#21214E</span></div>
+    <div class="sw dark" style="background:var(--indigo-800)"><span class="name">800</span><span class="hex">#2C2C66</span></div>
+    <div class="sw dark" style="background:var(--indigo-700)"><span class="name">700 · base</span><span class="hex">#383880</span></div>
+    <div class="sw light" style="background:var(--indigo-300)"><span class="name">300</span><span class="hex">#A6A6CC</span></div>
+    <div class="sw light" style="background:var(--indigo-100)"><span class="name">100</span><span class="hex">#E4E4F0</span></div>
+  </div>
+</body>
+</html>

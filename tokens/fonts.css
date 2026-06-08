@@ -1,0 +1,87 @@
+/* ============================================================
+   Renacimiento — Webfonts (fully self-hosted)
+   ------------------------------------------------------------
+   Type system from the Manual de Identidad:
+     • Quantify  → masthead, covers (PORTADAS), display headlines
+                   (the wordmark font). Provided: Quantify.ttf.
+     • Franklin Gothic Medium Condensed → article titles, kickers,
+                   pull-quotes, data.  Provided: FRAMDCN.TTF.
+     • Lato      → running body text. Provided: full weight set.
+   All faces are self-hosted — no CDN dependency.
+   ============================================================ */
+
+/* ---- Quantify — brand display / wordmark face ---- */
+@font-face {
+  font-family: 'Quantify';
+  src: url('../assets/fonts/Quantify.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---- Franklin Gothic Medium Condensed — titles / kickers / quotes ---- */
+@font-face {
+  font-family: 'Franklin Gothic Cond';
+  src: url('../assets/fonts/FranklinGothicMediumCond.ttf') format('truetype');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---- Lato — running body (Light / Regular / Bold / Black + italics) ---- */
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('../assets/fonts/Lato-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

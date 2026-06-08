@@ -1,0 +1,22 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Radii & borders" subtitle="Nearly square corners · hairline + ink top-rule" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 24px; background: var(--paper-1); display: flex; gap: 18px; align-items: center; }
+  .box { width: 84px; height: 84px; background: var(--paper-0); border: 1px solid var(--line); display: flex; align-items: flex-end; justify-content: center; padding-bottom: 8px; }
+  .t { font-family: var(--font-mono); font-size: 11px; color: var(--ink-500); }
+  .pill { width: 110px; height: 40px; border-radius: var(--radius-pill); background: var(--indigo-100); border: 1px solid var(--indigo-300); display:flex; align-items:center; justify-content:center; }
+  .rule { width: 130px; height: 84px; border-top: 1.5px solid var(--ink-900); padding-top: 8px; }
+</style>
+</head>
+<body>
+  <div class="box" style="border-radius:var(--radius-sm)"><span class="t">sm · 2</span></div>
+  <div class="box" style="border-radius:var(--radius-md)"><span class="t">md · 4</span></div>
+  <div class="box" style="border-radius:var(--radius-lg)"><span class="t">lg · 8</span></div>
+  <div class="pill"><span class="t">pill · tags</span></div>
+  <div class="rule"><span class="t">ink top-rule</span></div>
+</body>
+</html>

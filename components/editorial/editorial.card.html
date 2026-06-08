@@ -1,0 +1,68 @@
+<!-- @dsCard group="Components" viewport="700x620" name="Editorial — ArticleCard · EditionCover · PullQuote · FilterTabs" subtitle="The magazine's content units" -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { margin: 0; padding: 28px; background: var(--paper-1); }
+  .group { margin-bottom: 30px; }
+  .glabel { font-family: var(--font-title); font-size: 11px; letter-spacing: var(--ls-kicker); text-transform: uppercase; color: var(--ink-400); margin: 0 0 16px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script>if(!window.RenacimientoDesignSystem_74cf3b){document.write('<script src="../../assets/ds-bundle.js"><\/script>');}</script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel">
+    const { ArticleCard, EditionCover, PullQuote, FilterTabs } = window.RenacimientoDesignSystem_74cf3b;
+    const IMG1 = "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600&q=70&auto=format&fit=crop";
+    const IMG2 = "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&q=70&auto=format&fit=crop";
+    function Demo() {
+      const [cat, setCat] = React.useState('Todos');
+      return (
+        <div>
+          <div className="group">
+            <p className="glabel">FilterTabs</p>
+            <FilterTabs options={['Todos','Personas','Iniciativas','Opinión','Ediciones']} value={cat} onChange={setCat} />
+          </div>
+          <div className="group">
+            <p className="glabel">ArticleCard</p>
+            <div className="grid3">
+              <ArticleCard category="personas" image={IMG1}
+                title="La maestra que reinventó su escuela rural"
+                standfirst="Un aula olvidada, vuelta laboratorio de esperanza."
+                author="Laura Mejía" date="12 may 2026" />
+              <ArticleCard category="iniciativas" image={IMG2}
+                title="Sembrar futuro en un páramo olvidado"
+                standfirst="Veinte familias y una cooperativa que devolvió la vida a la montaña."
+                author="C. Rojas" date="04 may 2026" />
+              <ArticleCard category="opinion" image={false}
+                title="Renacer no es empezar de cero"
+                standfirst="Una reflexión sobre el pensamiento vitalista y la construcción colectiva."
+                author="Editorial" date="01 may 2026" />
+            </div>
+          </div>
+          <div className="group" style={{display:'grid', gridTemplateColumns:'1fr 1fr', gap:'32px', alignItems:'center'}}>
+            <div>
+              <p className="glabel">EditionCover</p>
+              <div style={{width:200}}>
+                <EditionCover number={1} title="Renacer colectivo" date="Mayo 2026" />
+              </div>
+            </div>
+            <div>
+              <p className="glabel">PullQuote</p>
+              <PullQuote cite="Ana, fundadora">Renacer no es empezar de cero; es volver a creer.</PullQuote>
+            </div>
+          </div>
+        </div>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  </script>
+</body>
+</html>
